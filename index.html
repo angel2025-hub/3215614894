@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Empanadas Deliciosas</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #fff8f0;
+      color: #333;
+    }
+
+    header {
+      background-color: #ff6b35;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px 10%;
+      background-color: #ffe0c7;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 500px;
+    }
+
+    .hero-text h2 {
+      font-size: 2em;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      font-size: 1.1em;
+      margin-bottom: 25px;
+    }
+
+    .hero-text button {
+      padding: 10px 20px;
+      background-color: #ff6b35;
+      border: none;
+      color: white;
+      font-size: 1em;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .hero img {
+      max-width: 400px;
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .features {
+      text-align: center;
+      padding: 50px 10%;
+      background-color: #fff5eb;
+    }
+
+    .features h3 {
+      margin-bottom: 30px;
+      font-size: 1.8em;
+    }
+
+    .features p {
+      margin: 15px 0;
+      font-size: 1.1em;
+    }
+
+    footer {
+      background-color: #ff6b35;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media screen and (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero img {
+        margin-top: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Empanadas Deliciosas</h1>
+    <nav>
+      <a href="#menu">Menú</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>¡La mejor empanada de tu vida!</h2>
+      <p>Hechas con ingredientes frescos, masa casera y mucho amor. Elige tu sabor favorito y disfruta.</p>
+      <button onclick="alert('¡Haz tu pedido ahora!')">Haz tu pedido</button>
+    </div>
+    <img src="https://images.unsplash.com/photo-1603048299488-0475a318055a?auto=format&fit=crop&w=800&q=80" alt="Empanadas">
+  </section>
+
+  <section class="features" id="menu">
+    <h3>Nuestros Sabores</h3>
+    <p>🥩 Carne tradicional</p>
+    <p>🧀 Queso y jamón</p>
+    <p>🌽 Humita</p>
+    <p>🍄 Champiñones y queso</p>
+    <p>🔥 Picante especial</p>
+  </section>
+
+  <footer id="contacto">
+    <p>📞 Contáctanos: +54 11 1234 5678 | 📧 empanadas@deliciosas.com</p>
+    <p>&copy; 2025 Empanadas Deliciosas</p>
+  </footer>
+</body>
+</html>
